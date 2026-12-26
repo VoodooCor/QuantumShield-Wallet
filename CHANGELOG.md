@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.1.0-mainnet.5 — 2026-12-27
+
+### Fixed
+
+- После epoch boundary runtime, proposal authentication и future-vote verification используют текущий `active_validators()`; parent certificate продолжает использовать `last_block_validators()`.
+- Gossip prefilter принимает подписи validators, добавленных после genesis, вместо отклонения `wrong consensus chain or validator`.
+- Добавлен regression с пятым validator: current set, parent set, restart и ML-DSA vote verification.
+
+### Verified
+
+- Полный node suite и Clippy — PASS.
+- Домашний validator 4 запущен и остановлен через production shutdown files; активный worker подключён к Mainnet peers.
+
 ## v0.1.0-mainnet.4 — 2026-12-27
 
 ### Fixed

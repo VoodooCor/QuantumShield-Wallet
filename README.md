@@ -2,15 +2,15 @@
 
 Официальный Windows-кошелёк QuantumShield (QSH) для Mainnet: переводы, стейкинг, compute jobs и домашний worker в Docker.
 
-Текущий релиз: **v0.1.0-mainnet.4** · 27 декабря 2026.
+Текущий релиз: **v0.1.0-mainnet.5** · 27 декабря 2026.
 
 ## Скачать
 
 | Файл | Назначение |
 |---|---|
-| [QuantumShield Wallet Windows x64 ZIP](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.4/QuantumShield-Wallet-v0.1.0-mainnet.4-win-x64.zip) | Wallet, CLI, node/worker binaries, public genesis и инструкции |
-| [SHA256SUMS.txt](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.4/SHA256SUMS.txt) | Контрольные суммы всех release assets |
-| [Source ZIP](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.4/QuantumShield-Wallet-Source-v0.1.0-mainnet.4.zip) | Исходный код для воспроизводимой сборки |
+| [QuantumShield Wallet Windows x64 ZIP](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.5/QuantumShield-Wallet-v0.1.0-mainnet.5-win-x64.zip) | Wallet, CLI, node/worker binaries, public genesis и инструкции |
+| [SHA256SUMS.txt](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.5/SHA256SUMS.txt) | Контрольные суммы всех release assets |
+| [Source ZIP](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.5/QuantumShield-Wallet-Source-v0.1.0-mainnet.5.zip) | Исходный код для воспроизводимой сборки |
 
 [Все релизы](https://github.com/VoodooCor/QuantumShield-Wallet/releases) · [История изменений](CHANGELOG.md) · [Инструкция обновления](docs/UPDATE.md)
 
