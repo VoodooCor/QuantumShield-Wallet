@@ -1,5 +1,5 @@
 # Релизные и приватные файлы не попадают в Git
-release-assets/
+release-assets*/
 staging/
 runtime/
 

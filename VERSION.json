@@ -1,6 +1,6 @@
 {
   "product": "QuantumShield Wallet",
-  "version": "v0.1.0-mainnet.1",
+  "version": "v0.1.0-mainnet.2",
   "date": "2026-12-26",
   "network": "mainnet",
   "chain_id": "1628e963bc5955a0503a7620f1a102184799b77f3ac198da55d379f6e08dc468",
@@ -9,7 +9,7 @@
   "rpc": "https://rpc.quantumshieldai.online",
   "explorer": "https://explorer.quantumshieldai.online",
   "min_self_stake_base_units": "10000000000000",
-  "wallet_exe_sha256": "6052bc74302bdc4a45e2ed939c50221869e9ec442b43f87c949c121101aa5087",
+  "wallet_exe_sha256": "14569cff8b7c2e5f5ae3a1f207112554d35413e9e66aee95c9b22520305ab345",
   "cli_exe_sha256": "1e8405746f78190982260d25dcf8a8669e4c59dc2bbe36fd102ed2d6e6fb76fa",
   "node_exe_sha256": "8daa3b230c4c1b4f900037cc16f16644c8ed450d8e267eb616166f7de6a6d3f8",
   "worker_exe_sha256": "2a51f654ee97b932e34b16bea0d7f73c811c3e23de10b20931b068114ec5fca6",

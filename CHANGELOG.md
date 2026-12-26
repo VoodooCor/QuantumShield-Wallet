@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.1.0-mainnet.2 — 2026-12-26
+
+### Fixed
+
+- GPU utilization и used VRAM теперь получаются напрямую через `nvidia-smi`, когда Windows `sysinfo` probe возвращает `None`.
+- Добавлена температура GPU и fallback на прежний backend для систем без NVIDIA.
+- Подтверждены реальные RTX 5050 metrics и обновлён Mainnet wallet.
+
+### Release assets
+
+- Обновляются только Windows ZIP, Source ZIP и `SHA256SUMS.txt`.
+- Docker images не изменились и используются из `v0.1.0-mainnet.1`.
+
 ## v0.1.0-mainnet.1 — 2026-12-26
 
 ### Added

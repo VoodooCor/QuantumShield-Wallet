@@ -1,36 +1,35 @@
-# QuantumShield Wallet Mainnet v0.1.0-mainnet.1
+# QuantumShield Wallet Mainnet v0.1.0-mainnet.2
 
 Дата: 26 декабря 2026.
 
-Первый публичный Windows bundle с кошельком, стейкингом, compute jobs и домашним Mainnet worker.
+Обновление Windows wallet с исправленной GPU telemetry. Mainnet chain ID, genesis и Docker images не изменились.
 
-## Загрузки
+## Что скачать
 
-- Windows x64 wallet + CLI + node/worker + public genesis.
-- Source ZIP с pinned Rust/Node dependency manifests.
-- Три pinned production Docker images для worker.
-- `SHA256SUMS.txt` для проверки всех assets.
+- `QuantumShield-Wallet-v0.1.0-mainnet.2-win-x64.zip` — новый wallet, CLI, node/worker и public genesis.
+- `QuantumShield-Wallet-Source-v0.1.0-mainnet.2.zip` — исходный код с pinned dependency manifests.
+- `SHA256SUMS.txt` — hashes двух новых ZIP.
 
-Перед установкой прочитайте [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md). Для обычного wallet требуется WebView2 Runtime. Docker нужен только домашнему worker.
+Docker images загружать повторно не нужно. Используйте assets из [v0.1.0-mainnet.1](https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.1).
 
-## Основные изменения
+## Исправления
 
-- Start/Pause/Resume домашних Mainnet node/worker через desktop wallet.
-- Idle-only, background и farm режимы.
-- Exclusive manager lock и non-secret process logs.
-- Graceful cancellation активного Docker execution без подписи результата.
-- Раздельные owner/consensus/selection/libp2p identities и `register-validator` CLI.
-- Hardware telemetry, on-chain jobs и Docker/CPU preflight.
+- GPU utilization и used VRAM получаются через `nvidia-smi`, если Windows `sysinfo` probe возвращает `None`.
+- Добавлена температура GPU.
+- Для систем без NVIDIA сохранён прежний telemetry fallback.
+- Mainnet wallet EXE SHA-256: `14569cff8b7c2e5f5ae3a1f207112554d35413e9e66aee95c9b22520305ab345`.
 
 ## Проверки
 
-- Полный Rust workspace/fuzz regression — PASS.
-- Frontend — 79/79 PASS.
-- Native Mainnet UI, Docker preflight и реальный home node/worker Start/Pause — PASS.
-- Production — 87/87 SHA-256 checks PASS.
+- NVIDIA parser tests и wallet Clippy — PASS.
+- Frontend compute regression — 4/4 PASS.
+- Native Mainnet UI и Docker/pinned-image preflight — PASS.
+- На реальной RTX 5050 подтверждены utilization и температура.
 
-## Network status
+## Совместимость
 
-Chain ID и genesis candidate 2 не изменены. Домашний self-stake 100 000 QSH finalized на height 15. Validator registration `a4c7a71ee682518be3d43cf14ed639378d6fa6ef2d8091d84a14b585271eb3a6` отправлена без duplicate; её текущее on-chain состояние проверяется отдельно. Домашний compute job после epoch transition в этот релиз не включён как подтверждённый результат.
+- Chain ID: `1628e963bc5955a0503a7620f1a102184799b77f3ac198da55d379f6e08dc468`.
+- Формат vault, model digest и три pinned Docker image IDs не изменены.
+- Текущий production ONNX model `qsh-linear-v1` продолжает выполняться на CPU; GPU telemetry не означает CUDA execution.
 
-Приватные ключи, seed-фразы, vault, access tokens и runtime logs в assets не входят. Доходность не гарантируется.
+Приватные ключи, seed-фразы, vault и access tokens в assets не входят. Доходность не гарантируется.

@@ -21,7 +21,7 @@
 ```bash
 git init
 git add .gitignore LICENSE.md README.md CHANGELOG.md RELEASE_NOTES.md VERSION.json docs
-git commit -m "docs: prepare Mainnet wallet v0.1.0-mainnet.1"
+git commit -m "docs: prepare Mainnet wallet v0.1.0-mainnet.2"
 git branch -M main
 git remote add origin https://github.com/VoodooCor/QuantumShield-Wallet.git
 git push -u origin main
@@ -33,21 +33,18 @@ git push -u origin main
 
 Откройте https://github.com/VoodooCor/QuantumShield-Wallet/releases/new и укажите:
 
-- Tag: `v0.1.0-mainnet.1`.
+- Tag: `v0.1.0-mainnet.2`.
 - Target: `main`.
-- Release title: `QuantumShield Wallet Mainnet v0.1.0-mainnet.1`.
+- Release title: `QuantumShield Wallet Mainnet v0.1.0-mainnet.2`.
 - Description: содержимое `RELEASE_NOTES.md`.
 
-Загрузите из `release-assets/`:
+Загрузите из `release-assets-v0.1.0-mainnet.2/`:
 
-- `QuantumShield-Wallet-v0.1.0-mainnet.1-win-x64.zip`;
-- `QuantumShield-Wallet-Source-v0.1.0-mainnet.1.zip`;
-- `QuantumShield-Inference-2026-12-19.tar.gz`;
-- `QuantumShield-Jupyter-2026-12-19.tar.gz`;
-- `QuantumShield-Jupyter-Gateway-2026-12-19.tar.gz`;
+- `QuantumShield-Wallet-v0.1.0-mainnet.2-win-x64.zip`;
+- `QuantumShield-Wallet-Source-v0.1.0-mainnet.2.zip`;
 - `SHA256SUMS.txt`.
 
-Docker images находятся только в Release assets, не в Git tree. Это позволяет распространять большие archives без ограничения GitHub на обычные файлы репозитория.
+Docker images не изменились и повторно не загружаются: в описании и dependency links используются assets из `v0.1.0-mainnet.1`. Большие archives остаются только в Release assets и не попадают в Git tree.
 
 ## 4. После публикации
 
