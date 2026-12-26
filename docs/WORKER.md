@@ -71,7 +71,7 @@ sha256:701ffb4ef8bc4e5279da7998c3b0680efa30d4ad2f75b2afc6e01d19905a5812
 
 Для operator RPC используйте loopback вашей ноды. Публичный RPC применяется для чтения состояния, но spending policy CLI требует loopback operator endpoint. Не передавайте приватные ключи на VPS.
 
-Дождитесь finalized registration. `next_validator_id` назначается протоколом. Укажите полученный ID в `home-worker/node.toml` вместо примера `validator_id = 4`. Активация происходит на epoch transition; текущий epoch — 1440 блоков.
+Дождитесь finalized registration. `next_validator_id` назначается протоколом. Укажите полученный ID в `home-worker/node.toml` вместо примера `validator_id = 4`. Активация происходит на epoch transition; текущий epoch — 1440 блоков. Пока валидатор не входит в активный набор, оставьте `observer = true`: нода синхронизируется и проверяет блоки, но не создаёт proposals/votes. После epoch activation замените `observer = false` и перезапустите worker через Pause/Start для подписания.
 
 ## 4. Запуск
 

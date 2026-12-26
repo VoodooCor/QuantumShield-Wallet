@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.1.0-mainnet.3 — 2026-12-26
+
+### Fixed
+
+- `nvidia-smi`, Docker, PowerShell idle probe и node/worker запускаются скрыто: периодические CMD windows больше не мигают.
+- Новый validator больше не отклоняется из-за отсутствия в genesis set.
+- До epoch activation поддерживается `observer = true`: синхронизация и проверка блоков без собственных proposals/votes.
+- Добавлен read-only `/public-status` gateway для безопасной загрузки network status на сайте.
+
+### Verified
+
+- Hidden-process regression и Clippy.
+- Non-genesis validator storage tests.
+- Observer consensus tests без собственных подписей.
+- GPU telemetry native UI.
+- Read-only CORS 200 для `qsh_getStatus` и 403 для других методов.
+
 ## v0.1.0-mainnet.2 — 2026-12-26
 
 ### Fixed
