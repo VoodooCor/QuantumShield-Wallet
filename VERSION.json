@@ -1,7 +1,7 @@
 {
   "product": "QuantumShield Wallet",
-  "version": "v0.1.0-mainnet.3",
-  "date": "2026-12-26",
+  "version": "v0.1.0-mainnet.4",
+  "date": "2026-12-27",
   "network": "mainnet",
   "chain_id": "1628e963bc5955a0503a7620f1a102184799b77f3ac198da55d379f6e08dc468",
   "genesis_hash": "e289d39f06eaa49dde12351d98464749fd91769f77b01cf8c7d9b5b613c9823f",
@@ -11,7 +11,7 @@
   "min_self_stake_base_units": "10000000000000",
   "wallet_exe_sha256": "2745d04c5c50829f212193b3a2d76daf1ca04029972bec4acdc731e3b2825ec8",
   "cli_exe_sha256": "1e8405746f78190982260d25dcf8a8669e4c59dc2bbe36fd102ed2d6e6fb76fa",
-  "node_exe_sha256": "0dde8b33a9d3340ab9933ed762b078dd162f3d8d04f42779ddb30c6af419cbf3",
+  "node_exe_sha256": "b3613e3326800df0d751a986d03b4132645ce0e8934ede6d96cbb9997892ed83",
   "worker_exe_sha256": "e9af9fd51e245ae2aafcfaa307852c4ec757f3a11b06aa99e4a5de87e6971336",
   "model_reference": "builtin:qsh-linear-v1",
   "model_digest": "496080cab067025d9a1f4bca4b3359b96cc597bedb1ebfae7d5a42096768a129",

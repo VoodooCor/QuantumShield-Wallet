@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.1.0-mainnet.4 — 2026-12-27
+
+### Fixed
+
+- Исправлен Mainnet liveness: пустой `Propose` после catch-up теперь всегда имеет deadline, включая отсутствие mempool transactions, proposals и votes.
+- Пустые v3/v4 blocks проходят `execute_block_for_proposal`, поэтому `begin_block(height)` и `state_root` совпадают у proposer и остальных validators; legacy/v2 поведение сохранено.
+- После пропущенного proposal validators выпускают nil-prevote/nil-precommit и переходят к следующему scheduled proposer вместо бесконечного ожидания.
+- Добавлен regression `empty_propose_round_times_out_without_mempool_or_votes` с проверкой durable WAL.
+
+### Verified
+
+- Полный node suite, crash/recovery, четырёхнодовые v3/v4, storage и wire tests — PASS.
+- Два пустых Mainnet v4 block финализированы всеми validators с одинаковыми state roots; native UI и Docker preflight — PASS.
+- Node Clippy и rustfmt — PASS.
+- Четыре Mainnet VPS обновлены rolling upgrade с сохранением прежнего binary и без изменения genesis, chain data или ключей.
+
 ## v0.1.0-mainnet.3 — 2026-12-26
 
 ### Fixed
