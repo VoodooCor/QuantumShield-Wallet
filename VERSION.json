@@ -1,0 +1,21 @@
+{
+  "product": "QuantumShield Wallet",
+  "version": "v0.1.0-mainnet.1",
+  "date": "2026-12-26",
+  "network": "mainnet",
+  "chain_id": "1628e963bc5955a0503a7620f1a102184799b77f3ac198da55d379f6e08dc468",
+  "genesis_hash": "e289d39f06eaa49dde12351d98464749fd91769f77b01cf8c7d9b5b613c9823f",
+  "genesis_block_hash": "8e77b1591ab78e2d7d5a424e1eba6d45da0d93456ce99bdb4cac396cd8f7940f",
+  "rpc": "https://rpc.quantumshieldai.online",
+  "explorer": "https://explorer.quantumshieldai.online",
+  "min_self_stake_base_units": "10000000000000",
+  "wallet_exe_sha256": "6052bc74302bdc4a45e2ed939c50221869e9ec442b43f87c949c121101aa5087",
+  "cli_exe_sha256": "1e8405746f78190982260d25dcf8a8669e4c59dc2bbe36fd102ed2d6e6fb76fa",
+  "node_exe_sha256": "8daa3b230c4c1b4f900037cc16f16644c8ed450d8e267eb616166f7de6a6d3f8",
+  "worker_exe_sha256": "2a51f654ee97b932e34b16bea0d7f73c811c3e23de10b20931b068114ec5fca6",
+  "model_reference": "builtin:qsh-linear-v1",
+  "model_digest": "496080cab067025d9a1f4bca4b3359b96cc597bedb1ebfae7d5a42096768a129",
+  "inference_image_id": "sha256:c0d1a7ad935929b2fd1df3407eb6c48ba6d7623dca779ad13584bdbf714f852c",
+  "jupyter_image_id": "sha256:b727783f1391a9293142d4c8e5ffcd2941f2e1331713b99f6d82d411ab4791c7",
+  "jupyter_gateway_image_id": "sha256:701ffb4ef8bc4e5279da7998c3b0680efa30d4ad2f75b2afc6e01d19905a5812"
+}
