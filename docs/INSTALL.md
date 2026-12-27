@@ -3,12 +3,12 @@
 ## 1. Установка
 
 1. Установите WebView2 Runtime: https://developer.microsoft.com/microsoft-edge/webview2/#download-section.
-2. Откройте релиз: https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.5.
-3. Скачайте `QuantumShield-Wallet-v0.1.0-mainnet.5-win-x64.zip` и `SHA256SUMS.txt`.
+2. Откройте релиз: https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.6.
+3. Скачайте `QuantumShield-Wallet-v0.1.0-mainnet.6-win-x64.zip` и `SHA256SUMS.txt`.
 4. В PowerShell выполните:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 ".\QuantumShield-Wallet-v0.1.0-mainnet.5-win-x64.zip"
+Get-FileHash -Algorithm SHA256 ".\QuantumShield-Wallet-v0.1.0-mainnet.6-win-x64.zip"
 ```
 
 Сверьте результат с hash ZIP из `SHA256SUMS.txt`.

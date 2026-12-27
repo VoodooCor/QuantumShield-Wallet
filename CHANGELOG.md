@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.1.0-mainnet.6 — 2026-12-27
+
+### Fixed
+
+- Устранена блокировка создания vault фоновым запросом staking history.
+- Staking status запрашивается только на вкладке «Майнинг» после разблокировки vault.
+- Worker panel и Docker preflight доступны во время finalized compute verification.
+- Запрещены overlapping compute refresh calls.
+- Native test harness сохраняет несекретные stdout/stderr и использует mouse-click fallback для WebView2.
+- IA-018: dynamic validator set и epoch seed обновляются после finalized block, предотвращая остановку validators на следующих epoch boundaries.
+
+### Verified
+
+- Frontend 79/79 PASS.
+- Полный node suite и workspace regression PASS.
+- Native Mainnet preflight на основном ПК и clean-laptop acceptance PASS.
+- Wallet Clippy, rustfmt и production manifest 87/87 PASS.
+
 ## v0.1.0-mainnet.5 — 2026-12-27
 
 ### Fixed
