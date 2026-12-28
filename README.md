@@ -2,15 +2,15 @@
 
 Официальный Windows-кошелёк QuantumShield (QSH) для Mainnet: переводы, стейкинг, compute jobs и домашний worker в Docker.
 
-Текущий релиз: **v0.1.0-mainnet.6** · 27 декабря 2026.
+Текущий релиз: **v0.1.0-mainnet.8** · 29 декабря 2026.
 
 ## Скачать
 
 | Файл | Назначение |
 |---|---|
-| [QuantumShield Wallet Windows x64 ZIP](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.6/QuantumShield-Wallet-v0.1.0-mainnet.6-win-x64.zip) | Wallet, CLI, node/worker binaries, public genesis и инструкции |
-| [SHA256SUMS.txt](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.6/SHA256SUMS.txt) | Контрольные суммы всех release assets |
-| [Source ZIP](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.6/QuantumShield-Wallet-Source-v0.1.0-mainnet.6.zip) | Исходный код для воспроизводимой сборки |
+| [QuantumShield Wallet Windows x64 ZIP](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.8/QuantumShield-Wallet-v0.1.0-mainnet.8-win-x64.zip) | Wallet, CLI, node/worker binaries, public genesis и инструкции |
+| [SHA256SUMS.txt](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.8/SHA256SUMS.txt) | Контрольные суммы всех release assets |
+| [Source ZIP](https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.8/QuantumShield-Wallet-Source-v0.1.0-mainnet.8.zip) | Исходный код для воспроизводимой сборки |
 
 [Все релизы](https://github.com/VoodooCor/QuantumShield-Wallet/releases) · [История изменений](CHANGELOG.md) · [Инструкция обновления](docs/UPDATE.md)
 
@@ -31,6 +31,8 @@
 - Делегирование, undelegate/withdraw и validator registration через CLI.
 - Compute funding, API/Jupyter jobs и on-chain state.
 - Домашний Mainnet node/worker с Start/Pause/Resume и режимами idle/background/farm.
+- TinyLlama 1.1B Chat на NVIDIA Pascal–RTX 50 или CPU через изолированный multi-CUDA Docker image.
+- Несколько compute actions в одном block и batch history до 128 blocks с authenticated checkpoint.
 - Docker sandbox с pinned images, resource limits и graceful cancellation текущего execution.
 
 ## Что нужно для домашнего worker
@@ -39,6 +41,7 @@
 
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) с WSL 2 и Linux containers;
 - три pinned production images из [релиза v0.1.0-mainnet.1](https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.1);
+- для TinyLlama — [multi-CUDA image](https://rpc.quantumshieldai.online/models/tinyllama-multicuda.tar.gz) с SHA-256 `d00227038ef1845e27173102d61162ff26a0f183ed1bc0a4dbdefec5f3700f9e`;
 - отдельные owner/consensus/selection/libp2p keys;
 - активная validator registration и минимум **100 000 QSH self-stake**;
 - свободные P2P/RPC ports и доступ к Mainnet.

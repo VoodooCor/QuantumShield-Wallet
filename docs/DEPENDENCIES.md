@@ -20,6 +20,8 @@
 | Inference image | Pinned ONNX execution | https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.1/QuantumShield-Inference-2026-12-19.tar.gz |
 | Jupyter image | Jupyter-mode jobs | https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.1/QuantumShield-Jupyter-2026-12-19.tar.gz |
 | Jupyter gateway image | Authenticated HTTP/WebSocket access | https://github.com/VoodooCor/QuantumShield-Wallet/releases/download/v0.1.0-mainnet.1/QuantumShield-Jupyter-Gateway-2026-12-19.tar.gz |
+| TinyLlama multi-CUDA image | NVIDIA Pascal–RTX 50 и CPU inference | https://rpc.quantumshieldai.online/models/tinyllama-multicuda.tar.gz |
+| TinyLlama GGUF | Модель для воспроизводимой пересборки image | https://rpc.quantumshieldai.online/models/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf |
 
 Все три image archive необходимы worker для прохождения preflight. Загрузка выполняется локально через `docker load`, затем `docker image inspect` должен подтвердить exact IDs из `docs/WORKER.md`.
 

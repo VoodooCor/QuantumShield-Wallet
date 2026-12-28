@@ -26,6 +26,25 @@ sha256:b727783f1391a9293142d4c8e5ffcd2941f2e1331713b99f6d82d411ab4791c7
 sha256:701ffb4ef8bc4e5279da7998c3b0680efa30d4ad2f75b2afc6e01d19905a5812
 ```
 
+### TinyLlama GPU/CPU
+
+Для TinyLlama дополнительно загрузите multi-CUDA image (5,55 GB). Он поддерживает NVIDIA Pascal, Turing, Ampere, Ada, Hopper и RTX 50, а также CPU fallback:
+
+```powershell
+Invoke-WebRequest `
+  -Uri "https://rpc.quantumshieldai.online/models/tinyllama-multicuda.tar.gz" `
+  -OutFile "tinyllama-multicuda.tar.gz"
+(Get-FileHash -Algorithm SHA256 "tinyllama-multicuda.tar.gz").Hash.ToLowerInvariant()
+docker load -i "tinyllama-multicuda.tar.gz"
+docker image inspect sha256:5c30554dee5173412348355da4c91d8adf69bb2c06f4f83ea9dd75a0ff55428e
+```
+
+Ожидаемый SHA-256 archive: `d00227038ef1845e27173102d61162ff26a0f183ed1bc0a4dbdefec5f3700f9e`.
+
+Сохраните прежний `home-worker/worker.json`, затем используйте `home-worker/worker.tinyllama.json` как новый `worker.json`. Проверьте пути `owner_key_path` и `shutdown_file`. Для CPU-only установите в sandbox `"gpu": false`; для NVIDIA оставьте `true`. Не запускайте worker до загрузки exact image ID.
+
+Model reference: `builtin:tinyllama-1.1b-chat-q4km-v1`. Raw SHA3-256 модели: `27dd93103d21600b967d9f8fac8e87f31ff30ed2c613a6fee1207ef3bce6b69f`. Отдельный GGUF доступен по адресу https://rpc.quantumshieldai.online/models/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf с SHA-256 `9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0`; он нужен только для воспроизводимой пересборки image, а не для `docker load`.
+
 ## 2. Приватные identities
 
 Создайте каталог с ограниченным доступом, например `C:\QuantumShield-private`. Не используйте общий/GitHub каталог. Из корня распакованного bundle выполните:

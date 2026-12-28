@@ -1,5 +1,28 @@
 # Changelog
 
+## v0.1.0-mainnet.8 — 2026-12-29
+
+### Fixed
+
+- Исправлена сериализация баланса: backend теперь возвращает `base_units`, а RPC-поле `balance` принимается через alias. Общий баланс и доступно показывают точные значения, включая `0.00 QSH`.
+- Надписи network errors и пустого кошелька используют фактический `mainnet` профиль.
+- Добавлена операторская команда `--reset-consensus` для recovery несовпадающих rounds без изменения finalized history.
+- Mainnet node config поддерживает `min_block_interval_ms = 360000` (6 минут); ожидание между finalized blocks не отменяет штатные propose timeouts и regossip.
+- Добавлен authenticated `qsh_getFinalityCheckpoint`: wallet проверяет BFT certificate, parent linkage и canonical state root свежего snapshot вместо обязательной загрузки всей истории. Старые транзакции по требованию используют полный replay от genesis.
+- Добавлен bounded `qsh_getBlocks`: до 128 blocks на запрос и ограниченный размер ответа; wallet сохраняет проверку каждого certificate и state transition.
+- Wallet status и receive QR больше не ждут длительную finalized-history проверку. Во время синхронизации отображается отдельное состояние в боковой панели.
+- Интервал применяется только в `Propose`: recovery replay для Prevote/Precommit и штатный regossip не задерживаются; `start_consensus` не вызывается на каждом tick.
+- IA-020: candidate builder исполняет каждый полный candidate от parent state; несколько native actions теперь включаются в один block без parent-root mismatch или повторного применения предыдущих действий.
+- Добавлен canonical TinyLlama manifest и opt-in GPU sandbox с прежними Docker isolation/resource limits.
+- Добавлен multi-CUDA TinyLlama image для NVIDIA Pascal–RTX 50 и CPU fallback с одинаковым canonical output.
+
+### Verified
+
+- Полный node suite, real-process fault recovery и wallet regression — PASS.
+- Frontend 79/79 PASS; Clippy `-D warnings` и rustfmt — PASS.
+- RPC batch bounds/response budget, empty-round timeout, block interval и nonblocking status/QR regression — PASS.
+- Mainnet TinyLlama jobs `b89…ae8` и `c4f6…34f71`: 3/3 submissions, confirmed heights 37650 и 37656; клиент получил `The capital of France is Paris.`
+
 ## v0.1.0-mainnet.6 — 2026-12-27
 
 ### Fixed

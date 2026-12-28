@@ -11,14 +11,15 @@
 | Website | https://www.quantumshieldai.online (после активации GitHub Pages/DNS) |
 | Mainnet RPC | https://rpc.quantumshieldai.online |
 | Explorer | https://explorer.quantumshieldai.online |
-| Wallet release | https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.2 |
+| Wallet release | https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.8 |
 | Source | https://github.com/VoodooCor/quantumshield |
 | Chain ID | `1628e963bc5955a0503a7620f1a102184799b77f3ac198da55d379f6e08dc468` |
 | Genesis hash | `e289d39f06eaa49dde12351d98464749fd91769f77b01cf8c7d9b5b613c9823f` |
 | Genesis block | `8e77b1591ab78e2d7d5a424e1eba6d45da0d93456ce99bdb4cac396cd8f7940f` |
 | Total supply | 1 000 000 000 QSH |
-| Compute model | Deterministic ONNX execution, 3 workers, dispute window и slashing |
+| Compute model | TinyLlama 1.1B и deterministic ONNX, 3 workers, GPU/CPU, dispute window и slashing |
 | First confirmed compute | Job `0a29bf4dfef5a6be20b9666af55c55006e2f548c8a2c1a84e0d0d1a30b154b7b`, height 8, 3/3 submissions |
+| TinyLlama AI compute | Jobs `b89b3259cba06a7338ade6b0671872b8a276520d9a55e4fb05504e42d1866ae8` и `c4f6a2eb7e95eff95d48e5038bd5b228c27bb046b9d119b0f172ddb783d34f71`, heights 37650/37656, 3/3, ответ `The capital of France is Paris.` |
 | Home validator | Validator 4, registration finalized на height 16 |
 
 ## 2. Supply methodology
@@ -64,23 +65,51 @@ CoinGecko предупреждает, что недостаточные liquidit
 
 Базовая подача заявки бесплатна. Повторные заявки с неполными данными или спам ухудшают рассмотрение.
 
-## 4. Готовность
+## 4. Черновик Preview Listing
+
+Официальная форма: https://partner.coingecko.com/request-form/new. Выбрать **Preview Listing**. Правила подтверждают возможность отметить TGE как **Yet to be Confirmed** и выбрать exchange placeholder, если подтверждённой биржи ещё нет: https://support.coingecko.com/articles/8781880141-how-to-preview-list-tokens-on-Coingecko.
+
+| Поле | Подготовленное значение |
+|---|---|
+| Project / Ticker | QuantumShield / QSH |
+| Asset type | Native Mainnet coin, contract address отсутствует |
+| Chain | QuantumShield Mainnet, chain ID из раздела 1; если сети нет в форме, нужен отдельный Asset Platform & Chains request |
+| Website | https://www.quantumshieldai.online |
+| Explorer | https://explorer.quantumshieldai.online |
+| Source / releases | https://github.com/VoodooCor/QuantumShield-Wallet и https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.8 |
+| TGE date/time | **Yet to be Confirmed** для первого exchange market; Mainnet уже работает |
+| Exchange | Подтверждённой биржи нет; placeholder по официальной инструкции |
+| Supply | Total 1 000 000 000 QSH; conservative market float 80 000 000.01 QSH, окончательная методика на проверке CoinGecko |
+| Verification links | Website, v0.1.0-mainnet.8 release, Source ZIP, `PROJECT_METADATA.json`, Mainnet TinyLlama jobs на heights 37650/37656 |
+| Owner contact/community | Заполняет владелец перед отправкой; публичные official channels ещё требуются |
+
+Текст **Additional Information**:
+
+> Kindly PREVIEW-LIST QuantumShield (QSH), a native Mainnet coin for verifiable AI compute. Mainnet is live, while the first exchange market and TGE date are yet to be confirmed. No exchange is confirmed at this stage; a placeholder is selected as permitted by the Preview Listing guide. Public evidence includes our official website, v0.1.0-mainnet.8 release and reproducible Source ZIP. Mainnet TinyLlama jobs b89b3259cba06a7338ade6b0671872b8a276520d9a55e4fb05504e42d1866ae8 and c4f6a2eb7e95eff95d48e5038bd5b228c27bb046b9d119b0f172ddb783d34f71 reached 3/3 matching submissions at heights 37650 and 37656. Total genesis supply is 1,000,000,000 QSH; our conservative market float methodology is published in PROJECT_METADATA.json. Official links: https://www.quantumshieldai.online and https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.8
+
+Заявка пока не отправлена. Перед отправкой владелец входит в официальный аккаунт, добавляет contact/community links и публикует verification announcement, подтверждающее, что заявка отправлена командой проекта.
+
+Шаблон announcement для публикации **только после фактической отправки**:
+
+> QuantumShield has submitted a Preview Listing request to CoinGecko. The first exchange market and TGE date are yet to be confirmed. Official project evidence: https://www.quantumshieldai.online and https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.8
+
+## 5. Готовность
 
 | Область | Статус |
 |---|---|
 | Mainnet chain/genesis | Готово |
 | Public RPC/explorer | Работают |
-| Windows wallet и обновления | `v0.1.0-mainnet.1`, `v0.1.0-mainnet.2` опубликованы |
-| Real compute lifecycle | Подтверждён на Mainnet |
+| Windows wallet и обновления | `v0.1.0-mainnet.8` опубликован и проверен повторным download |
+| Real compute lifecycle | Подтверждён на Mainnet, включая TinyLlama 3/3 и домашний GPU worker |
 | Home validator registration | Finalized на height 16 |
-| Public website | Требуется включить GitHub Pages и DNS |
-| Clean-machine public ZIP acceptance | Ожидает включения ноутбука |
+| Public website | Работает по HTTPS, release/TinyLlama evidence обновлены |
+| Clean-machine public ZIP acceptance | Проверено на ноутбуке и изолированном native Mainnet profile |
 | Active exchange/liquidity | Пока отсутствует |
 | Price/volume API | Пока отсутствует реальный рынок |
 | Social/community links | Требуются официальные каналы |
 | Listing application | Не отправлена |
 
-## 5. Evidence для заявки
+## 6. Evidence для заявки
 
 - Website, GitHub release history и Source ZIP.
 - Genesis fingerprints и supply methodology из `PROJECT_METADATA.json`.
@@ -90,12 +119,10 @@ CoinGecko предупреждает, что недостаточные liquidit
 - Liquidity addresses, LP-token custody/lock evidence и exchange links после запуска рынка.
 - Официальная контактная роль владельца проекта и ссылки на социальные каналы.
 
-## 6. Что остаётся сделать владельцу
+## 7. Что остаётся сделать владельцу
 
-1. Включить сайт и проверить его из приватного окна.
-2. Проверить публичный ZIP на чистой машине.
-3. Выбрать биржу/chain для первой пары и утвердить counter-asset budget.
-4. Утвердить `LIQUIDITY_BOOTSTRAP.md` или изменить его отдельным решением.
-5. Запустить реальную пару, опубликовать custody/LP-lock и начать органическое использование.
-6. Создать официальные контактные и community links.
-7. Подать Preview Listing до торгов либо обычную заявку после появления устойчивого рынка.
+1. Выбрать биржу/chain для первой пары и утвердить counter-asset budget.
+2. Утвердить `LIQUIDITY_BOOTSTRAP.md` или изменить его отдельным решением.
+3. Запустить реальную пару, опубликовать custody/LP-lock и начать органическое использование.
+4. Создать официальные контактные и community links.
+5. Подать Preview Listing до торгов либо обычную заявку после появления устойчивого рынка.

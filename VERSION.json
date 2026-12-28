@@ -1,7 +1,7 @@
 {
   "product": "QuantumShield Wallet",
-  "version": "v0.1.0-mainnet.6",
-  "date": "2026-12-27",
+  "version": "v0.1.0-mainnet.8",
+  "date": "2026-12-29",
   "network": "mainnet",
   "chain_id": "1628e963bc5955a0503a7620f1a102184799b77f3ac198da55d379f6e08dc468",
   "genesis_hash": "e289d39f06eaa49dde12351d98464749fd91769f77b01cf8c7d9b5b613c9823f",
@@ -9,13 +9,18 @@
   "rpc": "https://rpc.quantumshieldai.online",
   "explorer": "https://explorer.quantumshieldai.online",
   "min_self_stake_base_units": "10000000000000",
-  "wallet_exe_sha256": "b5b65ec8f34046ac9d6b621c070d2ef8725242650f3a42a0370d0281d0147775",
+  "wallet_exe_sha256": "3e599ca74d3fce563a4fda2d2324ae42f701d0125d4fe323959c144901856ed6",
   "cli_exe_sha256": "1e8405746f78190982260d25dcf8a8669e4c59dc2bbe36fd102ed2d6e6fb76fa",
-  "node_exe_sha256": "a43b8ffa37354740fb27a0306fcf74bc9167ba4fc202fc95c267bad5a168b42f",
-  "worker_exe_sha256": "e9af9fd51e245ae2aafcfaa307852c4ec757f3a11b06aa99e4a5de87e6971336",
+  "node_exe_sha256": "d406cc01aab9cacd49f511741e4d75fbed4b7ed9d1775ec09066d95d685611c6",
+  "linux_node_sha256": "110a20cfcaf397f18780918a8281552e92067944f5d1ea84e7c26960743c88f4",
+  "worker_exe_sha256": "3200a0a87c9f0a5c7888a0f231da9764f5a919628e351ca43e5d6bde0dcccef0",
   "model_reference": "builtin:qsh-linear-v1",
   "model_digest": "496080cab067025d9a1f4bca4b3359b96cc597bedb1ebfae7d5a42096768a129",
   "inference_image_id": "sha256:c0d1a7ad935929b2fd1df3407eb6c48ba6d7623dca779ad13584bdbf714f852c",
   "jupyter_image_id": "sha256:b727783f1391a9293142d4c8e5ffcd2941f2e1331713b99f6d82d411ab4791c7",
-  "jupyter_gateway_image_id": "sha256:701ffb4ef8bc4e5279da7998c3b0680efa30d4ad2f75b2afc6e01d19905a5812"
+  "jupyter_gateway_image_id": "sha256:701ffb4ef8bc4e5279da7998c3b0680efa30d4ad2f75b2afc6e01d19905a5812",
+  "tinyllama_model_reference": "builtin:tinyllama-1.1b-chat-q4km-v1",
+  "tinyllama_model_sha3_256": "27dd93103d21600b967d9f8fac8e87f31ff30ed2c613a6fee1207ef3bce6b69f",
+  "tinyllama_multicuda_image_id": "sha256:5c30554dee5173412348355da4c91d8adf69bb2c06f4f83ea9dd75a0ff55428e",
+  "tinyllama_multicuda_archive_sha256": "d00227038ef1845e27173102d61162ff26a0f183ed1bc0a4dbdefec5f3700f9e"
 }
