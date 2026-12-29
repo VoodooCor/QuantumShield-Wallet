@@ -1,5 +1,7 @@
 # CoinGecko readiness — QuantumShield (QSH)
 
+**Статус: Preview Listing заявка отправлена 2026-12-29. Request ID `CL2912260020`, pending review.** Официальное verification announcement: https://github.com/VoodooCor/QuantumShield-Wallet/issues/1
+
 Документ описывает фактическую готовность проекта и недостающие элементы заявки. Он не обещает листинг, цену, объём торгов или доходность.
 
 ## 1. Текущие публичные данные
@@ -8,7 +10,7 @@
 |---|---|
 | Project | QuantumShield |
 | Asset | Native Mainnet coin `QSH` |
-| Website | https://www.quantumshieldai.online (после активации GitHub Pages/DNS) |
+| Website | https://www.quantumshieldai.online |
 | Mainnet RPC | https://rpc.quantumshieldai.online |
 | Explorer | https://explorer.quantumshieldai.online |
 | Wallet release | https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.8 |
@@ -87,7 +89,7 @@ CoinGecko предупреждает, что недостаточные liquidit
 
 > Kindly PREVIEW-LIST QuantumShield (QSH), a native Mainnet coin for verifiable AI compute. Mainnet is live, while the first exchange market and TGE date are yet to be confirmed. No exchange is confirmed at this stage; a placeholder is selected as permitted by the Preview Listing guide. Public evidence includes our official website, v0.1.0-mainnet.8 release and reproducible Source ZIP. Mainnet TinyLlama jobs b89b3259cba06a7338ade6b0671872b8a276520d9a55e4fb05504e42d1866ae8 and c4f6a2eb7e95eff95d48e5038bd5b228c27bb046b9d119b0f172ddb783d34f71 reached 3/3 matching submissions at heights 37650 and 37656. Total genesis supply is 1,000,000,000 QSH; our conservative market float methodology is published in PROJECT_METADATA.json. Official links: https://www.quantumshieldai.online and https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.8
 
-Заявка пока не отправлена. Перед отправкой владелец входит в официальный аккаунт, добавляет contact/community links и публикует verification announcement, подтверждающее, что заявка отправлена командой проекта.
+Заявка отправлена: Request ID `CL2912260020`, статус pending review. Контактные данные и community links заполнены владельцем в официальной форме; verification announcement опубликовано в https://github.com/VoodooCor/QuantumShield-Wallet/issues/1.
 
 Шаблон announcement для публикации **только после фактической отправки**:
 
@@ -107,7 +109,7 @@ CoinGecko предупреждает, что недостаточные liquidit
 | Active exchange/liquidity | Пока отсутствует |
 | Price/volume API | Пока отсутствует реальный рынок |
 | Social/community links | Требуются официальные каналы |
-| Listing application | Не отправлена |
+| Listing application | Preview Listing отправлена: `CL2912260020`, pending review |
 
 ## 6. Evidence для заявки
 
@@ -125,4 +127,4 @@ CoinGecko предупреждает, что недостаточные liquidit
 2. Утвердить `LIQUIDITY_BOOTSTRAP.md` или изменить его отдельным решением.
 3. Запустить реальную пару, опубликовать custody/LP-lock и начать органическое использование.
 4. Создать официальные контактные и community links.
-5. Подать Preview Listing до торгов либо обычную заявку после появления устойчивого рынка.
+5. Preview Listing отправлена: `CL2912260020`; после появления устойчивого рынка подать обычную заявку.
