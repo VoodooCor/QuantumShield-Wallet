@@ -83,7 +83,7 @@ CoinGecko предупреждает, что недостаточные liquidit
 | Exchange | Подтверждённой биржи нет; placeholder по официальной инструкции |
 | Supply | Total 1 000 000 000 QSH; conservative market float 80 000 000.01 QSH, окончательная методика на проверке CoinGecko |
 | Verification links | Website, v0.1.0-mainnet.8 release, Source ZIP, `PROJECT_METADATA.json`, Mainnet TinyLlama jobs на heights 37650/37656 |
-| Owner contact/community | Заполняет владелец перед отправкой; публичные official channels ещё требуются |
+| Owner contact/community | Контактные данные владельца в форме; официальный канал: https://t.me/QuantumShieldAI |
 
 Текст **Additional Information**:
 
@@ -108,7 +108,7 @@ CoinGecko предупреждает, что недостаточные liquidit
 | Clean-machine public ZIP acceptance | Проверено на ноутбуке и изолированном native Mainnet profile |
 | Active exchange/liquidity | Пока отсутствует |
 | Price/volume API | Пока отсутствует реальный рынок |
-| Social/community links | Требуются официальные каналы |
+| Social/community links | Официальный Telegram: https://t.me/QuantumShieldAI |
 | Listing application | Preview Listing отправлена: `CL2912260020`, pending review |
 
 ## 6. Evidence для заявки
@@ -126,5 +126,5 @@ CoinGecko предупреждает, что недостаточные liquidit
 1. Выбрать биржу/chain для первой пары и утвердить counter-asset budget.
 2. Утвердить `LIQUIDITY_BOOTSTRAP.md` или изменить его отдельным решением.
 3. Запустить реальную пару, опубликовать custody/LP-lock и начать органическое использование.
-4. Создать официальные контактные и community links.
+4. Создать официальные контактные и community links: https://t.me/QuantumShieldAI.
 5. Preview Listing отправлена: `CL2912260020`; после появления устойчивого рынка подать обычную заявку.

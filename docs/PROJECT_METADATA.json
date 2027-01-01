@@ -1,6 +1,6 @@
 {
   "schema_version": "quantumshield.public-metadata.v1",
-  "updated": "2026-12-29",
+  "updated": "2027-01-02",
   "project": "QuantumShield",
   "ticker": "QSH",
   "asset_type": "native_mainnet_coin",
@@ -14,6 +14,7 @@
     "explorer": "https://explorer.quantumshieldai.online",
     "wallet_release": "https://github.com/VoodooCor/QuantumShield-Wallet/releases/tag/v0.1.0-mainnet.8",
     "source": "https://github.com/VoodooCor/quantumshield",
+    "telegram": "https://t.me/QuantumShieldAI",
     "coingecko_readiness": "https://github.com/VoodooCor/QuantumShield-Wallet/blob/main/docs/COINGECKO.md"
   },
   "supply": {

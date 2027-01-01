@@ -55,6 +55,10 @@
 - Chain ID: `1628e963bc5955a0503a7620f1a102184799b77f3ac198da55d379f6e08dc468`
 - Проверенная модель: https://rpc.quantumshieldai.online/models/qsh-linear-v1.onnx
 
+## Официальное сообщество
+
+- Telegram-канал: [QuantumShield AI](https://t.me/QuantumShieldAI)
+
 ## Обновления
 
 Проверяйте новую версию на [странице Releases](https://github.com/VoodooCor/QuantumShield-Wallet/releases), скачивайте ZIP только из неё и сверяйте SHA-256. Новый ZIP распаковывается в новый каталог; vault и приватные ключи в него не входят и остаются у вас.
